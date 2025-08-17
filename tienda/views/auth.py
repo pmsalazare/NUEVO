@@ -36,6 +36,8 @@ def register_view(request):
     return render(request, 'tienda/registration/registro.html', {'form': form})
 
 
-def logout_view(request):
-    logout(request)
-    return redirect('tienda:inicio')
+@login_required
+def perfil_view(request):
+    return render(request, 'perfil.html', {
+        'usuario': request.user
+    })

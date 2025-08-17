@@ -7585,3 +7585,865 @@ django.template.exceptions.TemplateDoesNotExist: tienda/productos/lista.html
 "GET /subastas/yamaha-r3/ HTTP/1.1" 200 11583
 "GET /static/tienda/js/main.js HTTP/1.1" 404 1978
 "GET / HTTP/1.1" 200 9915
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 200 9908
+"GET /static/css/style.css HTTP/1.1" 200 15900
+Internal Server Error: /motos/
+Traceback (most recent call last):
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\psycopg\cursor.py", line 97, in execute
+    raise ex.with_traceback(None)
+psycopg.errors.UndefinedTable: no existe la relación «tienda_subasta»
+LINE 1: ...sta"."estado", "tienda_subasta"."ganador_id" FROM "tienda_su...
+                                                             ^
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\tienda\views\views.py", line 65, in lista_motos
+    return render(request, 'tienda/subastas/lista_motos.html', {
+        'motos': motos
+    })
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\template\loader.py", line 62, in render_to_string
+    return template.render(context, request)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\template\backends\django.py", line 107, in render
+    return self.template.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\template\base.py", line 171, in render
+    return self._render(context)
+           ~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\template\base.py", line 163, in _render
+    return self.nodelist.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\template\base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\template\base.py", line 977, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\template\defaulttags.py", line 199, in render
+    len_values = len(values)
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\db\models\query.py", line 366, in __len__
+    self._fetch_all()
+    ~~~~~~~~~~~~~~~^^
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\db\models\query.py", line 1949, in _fetch_all
+    self._result_cache = list(self._iterable_class(self))
+                         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\db\models\query.py", line 91, in __iter__
+    results = compiler.execute_sql(
+        chunked_fetch=self.chunked_fetch, chunk_size=self.chunk_size
+    )
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\db\models\sql\compiler.py", line 1623, in execute_sql
+    cursor.execute(sql, params)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\db\backends\utils.py", line 122, in execute
+    return super().execute(sql, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\db\backends\utils.py", line 79, in execute
+    return self._execute_with_wrappers(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sql, params, many=False, executor=self._execute
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\db\backends\utils.py", line 92, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\db\backends\utils.py", line 100, in _execute
+    with self.db.wrap_database_errors:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\db\utils.py", line 91, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\psycopg\cursor.py", line 97, in execute
+    raise ex.with_traceback(None)
+django.db.utils.ProgrammingError: no existe la relación «tienda_subasta»
+LINE 1: ...sta"."estado", "tienda_subasta"."ganador_id" FROM "tienda_su...
+                                                             ^
+"GET /motos/ HTTP/1.1" 500 183924
+"GET /registro/ HTTP/1.1" 200 3761
+"GET /static/css/auth.css HTTP/1.1" 200 6396
+"GET /login/ HTTP/1.1" 200 1578
+"GET /contacto/ HTTP/1.1" 200 3224
+"GET /static/tienda/js/main.js HTTP/1.1" 404 1978
+"GET /contacto/ HTTP/1.1" 200 3224
+"GET /static/tienda/js/main.js HTTP/1.1" 404 1978
+"GET / HTTP/1.1" 200 9908
+"GET /login/ HTTP/1.1" 200 1578
+"GET /registro/ HTTP/1.1" 200 3761
+"GET /contacto/ HTTP/1.1" 200 3224
+"GET /static/tienda/js/main.js HTTP/1.1" 404 1978
+"GET /contacto/ HTTP/1.1" 200 3224
+"GET /static/css/style.css HTTP/1.1" 304 0
+"GET /static/tienda/js/main.js HTTP/1.1" 404 1978
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 200 9908
+"GET /static/css/style.css HTTP/1.1" 304 0
+"GET /contacto/ HTTP/1.1" 200 3079
+"GET /static/css/contacto.css HTTP/1.1" 404 1975
+"GET /static/js/contacto.js HTTP/1.1" 404 1969
+"GET /contacto/ HTTP/1.1" 200 3079
+"GET /static/css/contacto.css HTTP/1.1" 200 3023
+"GET /static/js/contacto.js HTTP/1.1" 200 455
+"GET / HTTP/1.1" 200 9908
+"GET /static/css/style.css HTTP/1.1" 304 0
+"GET /contacto/ HTTP/1.1" 200 3079
+"GET /static/css/contacto.css HTTP/1.1" 304 0
+"GET /static/js/contacto.js HTTP/1.1" 304 0
+"GET / HTTP/1.1" 200 9908
+"GET /static/css/style.css HTTP/1.1" 304 0
+"GET /contacto/ HTTP/1.1" 200 3079
+"GET /static/js/contacto.js HTTP/1.1" 304 0
+"GET /static/css/contacto.css HTTP/1.1" 200 1922
+"GET / HTTP/1.1" 200 9908
+"GET /contacto/ HTTP/1.1" 200 3079
+"GET /static/css/contacto.css HTTP/1.1" 200 1426
+"GET /contacto/ HTTP/1.1" 200 3079
+"GET /static/js/contacto.js HTTP/1.1" 304 0
+"GET /static/css/contacto.css HTTP/1.1" 200 3023
+"GET / HTTP/1.1" 200 9908
+"GET /static/css/style.css HTTP/1.1" 304 0
+"GET /contacto/ HTTP/1.1" 200 3079
+"GET /static/css/contacto.css HTTP/1.1" 200 4174
+"GET / HTTP/1.1" 200 9908
+"GET /contacto/ HTTP/1.1" 200 3079
+"GET /static/js/contacto.js HTTP/1.1" 304 0
+"GET /static/css/contacto.css HTTP/1.1" 200 4061
+"GET / HTTP/1.1" 200 9908
+"GET /registro/ HTTP/1.1" 200 3761
+"GET /static/css/auth.css HTTP/1.1" 304 0
+"GET /contacto/ HTTP/1.1" 200 2989
+"GET /static/css/contacto.css HTTP/1.1" 304 0
+"GET / HTTP/1.1" 200 9908
+"GET /contacto/ HTTP/1.1" 200 3079
+"GET /static/css/contacto.css HTTP/1.1" 304 0
+"GET / HTTP/1.1" 200 9908
+"GET /static/css/style.css HTTP/1.1" 304 0
+"GET /contacto/ HTTP/1.1" 200 3079
+"GET /static/css/contacto.css HTTP/1.1" 200 3861
+"GET / HTTP/1.1" 200 9908
+"GET /contacto/ HTTP/1.1" 200 3079
+"GET /static/css/contacto.css HTTP/1.1" 304 0
+"GET /registro/ HTTP/1.1" 200 3761
+"GET /contacto/ HTTP/1.1" 200 3079
+"GET /static/css/contacto.css HTTP/1.1" 304 0
+"GET /contacto/ HTTP/1.1" 200 3079
+"GET /static/css/contacto.css HTTP/1.1" 304 0
+"GET / HTTP/1.1" 200 9908
+"GET /registro/ HTTP/1.1" 200 3761
+"GET /registro/ HTTP/1.1" 200 3761
+"GET /login/ HTTP/1.1" 200 1578
+"GET / HTTP/1.1" 200 9908
+"GET / HTTP/1.1" 200 9908
+"GET /contacto/ HTTP/1.1" 200 3613
+"GET /static/css/contacto.css HTTP/1.1" 304 0
+"GET / HTTP/1.1" 200 9908
+"GET /contacto/ HTTP/1.1" 200 3079
+"GET /static/css/contacto.css HTTP/1.1" 304 0
+"GET / HTTP/1.1" 200 9908
+"GET /contacto/ HTTP/1.1" 200 3079
+"GET /static/css/contacto.css HTTP/1.1" 304 0
+"GET /static/js/contacto.js HTTP/1.1" 304 0
+"GET /registro/ HTTP/1.1" 200 3761
+"GET /registro/ HTTP/1.1" 200 3761
+"GET /static/css/auth.css HTTP/1.1" 200 5897
+"GET / HTTP/1.1" 200 9908
+"GET /static/css/style.css HTTP/1.1" 304 0
+"GET /login/ HTTP/1.1" 200 1578
+"GET /static/css/auth.css HTTP/1.1" 304 0
+"GET /registro/ HTTP/1.1" 200 3761
+"GET /static/css/auth.css HTTP/1.1" 304 0
+"GET / HTTP/1.1" 200 9908
+"GET /registro/ HTTP/1.1" 200 3209
+"GET /static/css/auth.css HTTP/1.1" 304 0
+"GET /registro/ HTTP/1.1" 200 3209
+"GET /login/ HTTP/1.1" 200 1578
+"GET /registro/ HTTP/1.1" 200 3209
+"GET /login/ HTTP/1.1" 200 1578
+"GET /registro/ HTTP/1.1" 200 3209
+"GET /registro/ HTTP/1.1" 200 3761
+"GET /login/ HTTP/1.1" 200 1578
+"GET /contacto/ HTTP/1.1" 200 3079
+"GET /static/css/contacto.css HTTP/1.1" 304 0
+"GET /static/js/contacto.js HTTP/1.1" 304 0
+"GET /registro/ HTTP/1.1" 200 3761
+"GET /static/css/auth.css HTTP/1.1" 304 0
+"GET /login/ HTTP/1.1" 200 1578
+"GET /registro/ HTTP/1.1" 200 3761
+"GET / HTTP/1.1" 200 9908
+"GET /registro/ HTTP/1.1" 200 5327
+"GET /static/css/auth.css HTTP/1.1" 304 0
+"GET /login/ HTTP/1.1" 200 3209
+"GET /registro/ HTTP/1.1" 200 5327
+"GET /login/ HTTP/1.1" 200 3209
+"GET / HTTP/1.1" 200 9908
+"GET /registro/ HTTP/1.1" 200 5327
+"GET /static/css/auth.css HTTP/1.1" 304 0
+"GET /login/ HTTP/1.1" 200 3209
+"GET /registro/ HTTP/1.1" 200 5327
+"GET / HTTP/1.1" 200 9908
+"GET /registro/ HTTP/1.1" 200 5327
+"GET /static/css/auth.css HTTP/1.1" 304 0
+"GET /login/ HTTP/1.1" 200 3209
+"GET / HTTP/1.1" 200 9908
+"GET /registro/ HTTP/1.1" 200 5327
+"GET /login/ HTTP/1.1" 200 3209
+"GET /registro/ HTTP/1.1" 200 5327
+"GET /login/ HTTP/1.1" 200 3209
+"GET /registro/ HTTP/1.1" 200 5327
+"GET /contacto/ HTTP/1.1" 200 3079
+"GET /static/css/contacto.css HTTP/1.1" 304 0
+"GET / HTTP/1.1" 200 9908
+"GET /contacto/ HTTP/1.1" 200 3079
+"GET / HTTP/1.1" 200 9908
+"GET / HTTP/1.1" 200 9908
+"GET /registro/ HTTP/1.1" 200 5327
+"GET /static/css/auth.css HTTP/1.1" 200 7371
+"GET /login/ HTTP/1.1" 200 3209
+"GET /static/css/auth.css HTTP/1.1" 304 0
+"GET /registro/ HTTP/1.1" 200 5327
+"GET /static/css/auth.css HTTP/1.1" 304 0
+"GET /login/ HTTP/1.1" 200 3209
+"GET /static/css/auth.css HTTP/1.1" 304 0
+"GET / HTTP/1.1" 200 9908
+"GET /static/css/style.css HTTP/1.1" 200 14742
+"GET / HTTP/1.1" 200 9908
+"GET /static/css/style.css HTTP/1.1" 200 15900
+"GET /registro/ HTTP/1.1" 200 5327
+"GET /static/css/auth.css HTTP/1.1" 304 0
+"GET /login/ HTTP/1.1" 200 3209
+"GET /registro/ HTTP/1.1" 200 5327
+"GET /static/css/auth.css HTTP/1.1" 304 0
+"GET /login/ HTTP/1.1" 200 3209
+"GET /registro/ HTTP/1.1" 200 5327
+"GET /registro/ HTTP/1.1" 200 5327
+"GET /static/css/auth.css HTTP/1.1" 304 0
+"GET /login/ HTTP/1.1" 200 3209
+"GET /registro/ HTTP/1.1" 200 5327
+"GET / HTTP/1.1" 200 9908
+"GET /static/css/style.css HTTP/1.1" 304 0
+"GET / HTTP/1.1" 200 9908
+"GET /registro/ HTTP/1.1" 200 5327
+"GET /static/css/auth.css HTTP/1.1" 200 7136
+"GET /login/ HTTP/1.1" 200 3209
+"GET /static/css/auth.css HTTP/1.1" 304 0
+"GET / HTTP/1.1" 200 9908
+"GET /static/css/style.css HTTP/1.1" 304 0
+"GET /registro/ HTTP/1.1" 200 5327
+"GET /static/css/auth.css HTTP/1.1" 200 6354
+"GET /login/ HTTP/1.1" 200 3209
+"GET /static/css/auth.css HTTP/1.1" 304 0
+"GET /registro/ HTTP/1.1" 200 5327
+"GET /registro/ HTTP/1.1" 200 5327
+"GET /static/css/auth.css HTTP/1.1" 304 0
+"GET /login/ HTTP/1.1" 200 3209
+"GET /registro/ HTTP/1.1" 200 5327
+"GET /login/ HTTP/1.1" 200 3209
+"GET /registro/ HTTP/1.1" 200 5327
+"GET /login/ HTTP/1.1" 200 3209
+"GET /static/css/auth.css HTTP/1.1" 304 0
+"GET / HTTP/1.1" 200 9908
+"GET /static/css/style.css HTTP/1.1" 304 0
+"GET /registro/ HTTP/1.1" 200 5327
+"GET /static/css/auth.css HTTP/1.1" 200 6789
+"GET /login/ HTTP/1.1" 200 3209
+"GET /static/css/auth.css HTTP/1.1" 304 0
+"GET /registro/ HTTP/1.1" 200 5327
+"GET /static/css/auth.css HTTP/1.1" 304 0
+"GET /login/ HTTP/1.1" 200 3209
+"GET /static/css/auth.css HTTP/1.1" 304 0
+"GET /registro/ HTTP/1.1" 200 5327
+"GET /static/css/auth.css HTTP/1.1" 200 6789
+"GET /login/ HTTP/1.1" 200 3209
+"GET /registro/ HTTP/1.1" 200 5327
+"GET /login/ HTTP/1.1" 200 3209
+"GET /registro/ HTTP/1.1" 200 5327
+"GET / HTTP/1.1" 200 9908
+"GET /static/css/style.css HTTP/1.1" 304 0
+"GET /registro/ HTTP/1.1" 200 5327
+"GET /static/css/auth.css HTTP/1.1" 200 6613
+"GET /login/ HTTP/1.1" 200 3209
+"GET /static/css/auth.css HTTP/1.1" 304 0
+"GET /registro/ HTTP/1.1" 200 5327
+"GET /static/css/auth.css HTTP/1.1" 304 0
+"GET /login/ HTTP/1.1" 200 3209
+"GET /static/css/auth.css HTTP/1.1" 304 0
+"GET /registro/ HTTP/1.1" 200 5327
+"GET /static/css/auth.css HTTP/1.1" 304 0
+"GET /login/ HTTP/1.1" 200 3209
+"GET /registro/ HTTP/1.1" 200 5327
+"GET /static/css/auth.css HTTP/1.1" 304 0
+"GET /registro/ HTTP/1.1" 200 5327
+"GET /static/css/auth.css HTTP/1.1" 200 6613
+"GET /contacto/ HTTP/1.1" 200 3079
+"GET /static/css/contacto.css HTTP/1.1" 304 0
+"GET /static/js/contacto.js HTTP/1.1" 304 0
+"GET /registro/ HTTP/1.1" 200 5327
+"GET /static/css/auth.css HTTP/1.1" 304 0
+"GET /registro/ HTTP/1.1" 200 5327
+"GET /login/ HTTP/1.1" 200 3209
+"GET / HTTP/1.1" 200 9908
+"GET /static/css/style.css HTTP/1.1" 304 0
+"GET /registro/ HTTP/1.1" 200 5327
+"GET /static/css/auth.css HTTP/1.1" 304 0
+"GET / HTTP/1.1" 200 9908
+"GET /registro/ HTTP/1.1" 200 5327
+"GET /static/css/auth.css HTTP/1.1" 200 5380
+"GET /login/ HTTP/1.1" 200 3209
+"GET /static/css/auth.css HTTP/1.1" 304 0
+"GET /registro/ HTTP/1.1" 200 5327
+"GET /static/css/auth.css HTTP/1.1" 304 0
+"GET /login/ HTTP/1.1" 200 3209
+"GET /static/css/auth.css HTTP/1.1" 200 5380
+"GET /registro/ HTTP/1.1" 200 5327
+"GET /static/css/auth.css HTTP/1.1" 304 0
+"GET /login/ HTTP/1.1" 200 3209
+"GET /static/css/auth.css HTTP/1.1" 304 0
+"GET /registro/ HTTP/1.1" 200 5327
+"GET /static/css/auth.css HTTP/1.1" 304 0
+"GET /login/ HTTP/1.1" 200 3209
+"GET /static/css/auth.css HTTP/1.1" 304 0
+"GET /registro/ HTTP/1.1" 200 5327
+"GET /static/css/auth.css HTTP/1.1" 304 0
+"GET /login/ HTTP/1.1" 200 3209
+"GET /static/css/auth.css HTTP/1.1" 304 0
+"GET /registro/ HTTP/1.1" 200 5327
+"GET /static/css/auth.css HTTP/1.1" 304 0
+"GET /login/ HTTP/1.1" 200 3209
+"GET /static/css/auth.css HTTP/1.1" 304 0
+"GET / HTTP/1.1" 200 9908
+"GET /login/ HTTP/1.1" 200 3209
+"GET /static/css/auth.css HTTP/1.1" 304 0
+"GET /registro/ HTTP/1.1" 200 5327
+"GET /static/css/auth.css HTTP/1.1" 304 0
+Internal Server Error: /registro/
+Traceback (most recent call last):
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\psycopg\cursor.py", line 97, in execute
+    raise ex.with_traceback(None)
+psycopg.errors.UndefinedTable: no existe la relación «auth_user»
+LINE 1: SELECT 1 AS "a" FROM "auth_user" WHERE UPPER("auth_user"."us...
+                             ^
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\tienda\views\auth.py", line 30, in register_view
+    if form.is_valid():
+       ~~~~~~~~~~~~~^^
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\forms\forms.py", line 206, in is_valid
+    return self.is_bound and not self.errors
+                                 ^^^^^^^^^^^
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\forms\forms.py", line 201, in errors
+    self.full_clean()
+    ~~~~~~~~~~~~~~~^^
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\forms\forms.py", line 337, in full_clean
+    self._clean_fields()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\forms\forms.py", line 347, in _clean_fields
+    value = getattr(self, "clean_%s" % name)()
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\contrib\auth\forms.py", line 277, in clean_username
+    and self._meta.model.objects.filter(username__iexact=username).exists()
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\db\models\query.py", line 1296, in exists
+    return self.query.has_results(using=self.db)
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\db\models\sql\query.py", line 674, in has_results
+    return compiler.has_results()
+           ~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\db\models\sql\compiler.py", line 1591, in has_results
+    return bool(self.execute_sql(SINGLE))
+                ~~~~~~~~~~~~~~~~^^^^^^^^
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\db\models\sql\compiler.py", line 1623, in execute_sql
+    cursor.execute(sql, params)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\db\backends\utils.py", line 122, in execute
+    return super().execute(sql, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\db\backends\utils.py", line 79, in execute
+    return self._execute_with_wrappers(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sql, params, many=False, executor=self._execute
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\db\backends\utils.py", line 92, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\db\backends\utils.py", line 100, in _execute
+    with self.db.wrap_database_errors:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\db\utils.py", line 91, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\psycopg\cursor.py", line 97, in execute
+    raise ex.with_traceback(None)
+django.db.utils.ProgrammingError: no existe la relación «auth_user»
+LINE 1: SELECT 1 AS "a" FROM "auth_user" WHERE UPPER("auth_user"."us...
+                             ^
+"POST /registro/ HTTP/1.1" 500 152199
+C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\miweb\settings.py changed, reloading.
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 200 9908
+"GET /static/css/style.css HTTP/1.1" 304 0
+"GET /registro/ HTTP/1.1" 200 5327
+"GET /static/css/auth.css HTTP/1.1" 304 0
+"POST /registro/ HTTP/1.1" 302 0
+"GET / HTTP/1.1" 200 9915
+"GET /logout/ HTTP/1.1" 302 0
+"GET / HTTP/1.1" 200 9908
+"GET /static/css/style.css HTTP/1.1" 304 0
+"GET /registro/ HTTP/1.1" 200 5327
+"GET /static/css/auth.css HTTP/1.1" 304 0
+"GET /login/ HTTP/1.1" 200 3209
+"POST /login/ HTTP/1.1" 302 0
+"GET / HTTP/1.1" 200 9915
+"GET / HTTP/1.1" 200 9915
+Not Found: /favicon.ico
+"GET /favicon.ico HTTP/1.1" 404 7965
+Internal Server Error: /
+Traceback (most recent call last):
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\template\backends\django.py", line 107, in render
+    return self.template.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\template\base.py", line 171, in render
+    return self._render(context)
+           ~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\template\base.py", line 163, in _render
+    return self.nodelist.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\template\base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\template\base.py", line 977, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\template\loader_tags.py", line 134, in render
+    compiled_parent = self.get_parent(context)
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\template\loader_tags.py", line 131, in get_parent
+    return self.find_template(parent, context)
+           ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\template\loader_tags.py", line 109, in find_template
+    template, origin = context.template.engine.find_template(
+                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        template_name,
+        ^^^^^^^^^^^^^^
+        skip=history,
+        ^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\template\engine.py", line 163, in find_template
+    raise TemplateDoesNotExist(name, tried=tried)
+django.template.exceptions.TemplateDoesNotExist: base.html
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\tienda\views\views.py", line 18, in inicio
+    return render(request, 'tienda/inicio.html', {
+    
+        'subastas_activas': subastas_activas
+    })
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\template\loader.py", line 62, in render_to_string
+    return template.render(context, request)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\template\backends\django.py", line 109, in render
+    reraise(exc, self.backend)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\template\backends\django.py", line 130, in reraise
+    raise new from exc
+django.template.exceptions.TemplateDoesNotExist: base.html
+"GET / HTTP/1.1" 500 130225
+Internal Server Error: /
+Traceback (most recent call last):
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\tienda\views\views.py", line 18, in inicio
+    return render(request, 'tienda/inicio.html', {
+    
+        'subastas_activas': subastas_activas
+    })
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\template\loader.py", line 62, in render_to_string
+    return template.render(context, request)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\template\backends\django.py", line 107, in render
+    return self.template.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\template\base.py", line 171, in render
+    return self._render(context)
+           ~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\template\base.py", line 163, in _render
+    return self.nodelist.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\template\base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\template\base.py", line 977, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\template\loader_tags.py", line 159, in render
+    return compiled_parent._render(context)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\template\base.py", line 163, in _render
+    return self.nodelist.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\template\base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\template\base.py", line 977, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\template\defaulttags.py", line 327, in render
+    return nodelist.render(context)
+           ~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\template\base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\template\base.py", line 977, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\template\defaulttags.py", line 480, in render
+    url = reverse(view_name, args=args, kwargs=kwargs, current_app=current_app)
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\urls\base.py", line 98, in reverse
+    resolved_url = resolver._reverse_with_prefix(view, prefix, *args, **kwargs)
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\urls\resolvers.py", line 831, in _reverse_with_prefix
+    raise NoReverseMatch(msg)
+django.urls.exceptions.NoReverseMatch: Reverse for 'perfil' not found. 'perfil' is not a valid view function or pattern name.
+"GET / HTTP/1.1" 500 156857
+C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\tienda\urls.py changed, reloading.
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\tienda\views\auth.py changed, reloading.
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 200 10134
+"GET /static/img/perfil.png HTTP/1.1" 404 1969
+"GET /static/css/style.css HTTP/1.1" 200 17192
+"GET /contacto/ HTTP/1.1" 200 3554
+"GET /static/css/contacto.css HTTP/1.1" 304 0
+"GET /static/js/contacto.js HTTP/1.1" 304 0
+"GET /static/img/user-icon.png HTTP/1.1" 404 1978
+"GET /static/css/auth.css HTTP/1.1" 200 5994
+"GET /contacto/ HTTP/1.1" 200 3554
+"GET /static/img/user-icon.png HTTP/1.1" 404 1978
+Internal Server Error: /perfil/
+Traceback (most recent call last):
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\contrib\auth\decorators.py", line 59, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\tienda\views\auth.py", line 41, in perfil_view
+    return render(request, 'perfil.html', {
+        'usuario': request.user
+    })
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\template\loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\template\loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: perfil.html
+"GET /perfil/ HTTP/1.1" 500 88296
+"GET /mis-subastas/ HTTP/1.1" 200 2486
+"GET /static/img/perfil.png HTTP/1.1" 404 1969
+"GET /logout/ HTTP/1.1" 302 0
+"GET / HTTP/1.1" 200 9832
+"GET /login/ HTTP/1.1" 200 3209
+"GET / HTTP/1.1" 200 9832
+"GET /static/css/style.css HTTP/1.1" 200 17176
+"GET /login/ HTTP/1.1" 200 3209
+"GET /static/css/auth.css HTTP/1.1" 304 0
+"POST /login/ HTTP/1.1" 200 3403
+"POST /login/ HTTP/1.1" 200 3403
+"POST /login/ HTTP/1.1" 200 3403
+"POST /login/ HTTP/1.1" 302 0
+"GET / HTTP/1.1" 200 10134
+"GET /static/css/style.css HTTP/1.1" 304 0
+"GET /static/img/perfil.png HTTP/1.1" 404 1969
+"GET /contacto/ HTTP/1.1" 200 3554
+"GET /static/css/style.css HTTP/1.1" 304 0
+"GET /static/img/user-icon.png HTTP/1.1" 404 1978
+Internal Server Error: /perfil/
+Traceback (most recent call last):
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\contrib\auth\decorators.py", line 59, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\tienda\views\auth.py", line 41, in perfil_view
+    return render(request, 'perfil.html', {
+        'usuario': request.user
+    })
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\template\loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\template\loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: perfil.html
+"GET /perfil/ HTTP/1.1" 500 88296
+"GET /mis-subastas/ HTTP/1.1" 200 2486
+"GET /static/img/perfil.png HTTP/1.1" 404 1969
+"GET / HTTP/1.1" 200 10134
+"GET /static/img/perfil.png HTTP/1.1" 404 1969
+"GET /mis-subastas/ HTTP/1.1" 200 2486
+"GET /static/css/style.css HTTP/1.1" 304 0
+"GET /static/img/perfil.png HTTP/1.1" 404 1969
+"GET / HTTP/1.1" 200 10134
+"GET /static/img/perfil.png HTTP/1.1" 404 1969
+"GET / HTTP/1.1" 200 10134
+"GET /static/img/perfil.png HTTP/1.1" 404 1969
+"GET /contacto/ HTTP/1.1" 200 3554
+"GET /static/css/style.css HTTP/1.1" 304 0
+"GET /static/css/auth.css HTTP/1.1" 304 0
+"GET /static/img/user-icon.png HTTP/1.1" 404 1978
+"GET /contacto/ HTTP/1.1" 200 3554
+"GET /static/css/style.css HTTP/1.1" 304 0
+"GET /static/img/user-icon.png HTTP/1.1" 404 1978
+"GET / HTTP/1.1" 200 10134
+"GET /static/css/style.css HTTP/1.1" 304 0
+"GET /static/img/perfil.png HTTP/1.1" 404 1969
+"GET / HTTP/1.1" 200 10134
+"GET /static/img/perfil.png HTTP/1.1" 404 1969
+"GET /mis-subastas/ HTTP/1.1" 200 2486
+"GET /static/img/perfil.png HTTP/1.1" 404 1969
+"GET /contacto/ HTTP/1.1" 200 3554
+"GET /static/css/auth.css HTTP/1.1" 304 0
+"GET /static/img/user-icon.png HTTP/1.1" 404 1978
+"GET / HTTP/1.1" 200 10144
+"GET /static/css/style.css HTTP/1.1" 304 0
+"GET /static/img/subastas/anonimo.png HTTP/1.1" 200 5061
+"GET / HTTP/1.1" 200 10144
+"GET /mis-subastas/ HTTP/1.1" 200 2496
+"GET /contacto/ HTTP/1.1" 200 3554
+"GET /static/css/auth.css HTTP/1.1" 304 0
+"GET /static/css/contacto.css HTTP/1.1" 304 0
+"GET /static/img/user-icon.png HTTP/1.1" 404 1978
+"GET /contacto/ HTTP/1.1" 200 3554
+"GET /static/img/user-icon.png HTTP/1.1" 404 1978
+"GET /contacto/ HTTP/1.1" 200 3561
+"GET /static/css/style.css HTTP/1.1" 304 0
+"GET /static/img/subastas/anonimo.png HTTP/1.1" 304 0
+"GET / HTTP/1.1" 200 10144
+"GET / HTTP/1.1" 200 10144
+"GET /static/css/style.css HTTP/1.1" 304 0
+"GET /static/img/subastas/anonimo.png HTTP/1.1" 304 0
+"GET /mis-subastas/ HTTP/1.1" 200 2496
+"GET /contacto/ HTTP/1.1" 200 3561
+"GET /static/css/auth.css HTTP/1.1" 304 0
+"GET /mis-subastas/ HTTP/1.1" 200 2496
+"GET / HTTP/1.1" 200 10144
+"GET /contacto/ HTTP/1.1" 200 3561
+"GET /contacto/ HTTP/1.1" 200 3561
+Internal Server Error: /perfil/
+Traceback (most recent call last):
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\contrib\auth\decorators.py", line 59, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\tienda\views\auth.py", line 41, in perfil_view
+    return render(request, 'perfil.html', {
+        'usuario': request.user
+    })
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\template\loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\template\loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: perfil.html
+"GET /perfil/ HTTP/1.1" 500 88296
+"GET /mis-subastas/ HTTP/1.1" 200 2496
+"GET / HTTP/1.1" 200 10144
+"GET / HTTP/1.1" 200 10144
+"GET /static/img/subastas/anonimo.png HTTP/1.1" 304 0
+"GET /static/css/style.css HTTP/1.1" 200 17460
+"GET /contacto/ HTTP/1.1" 200 3561
+"GET /static/css/style.css HTTP/1.1" 304 0
+"GET /logout/ HTTP/1.1" 302 0
+"GET / HTTP/1.1" 200 9832
+"GET /static/css/style.css HTTP/1.1" 304 0
+"GET /login/ HTTP/1.1" 200 3209
+"GET / HTTP/1.1" 200 9832
+"GET /static/css/style.css HTTP/1.1" 304 0
+"GET /contacto/ HTTP/1.1" 200 3201
+"GET / HTTP/1.1" 200 9832
+"GET /contacto/ HTTP/1.1" 200 3201
+"GET /static/css/style.css HTTP/1.1" 304 0
+"GET /registro/ HTTP/1.1" 200 5327
+"GET / HTTP/1.1" 200 9832
+"GET /static/css/style.css HTTP/1.1" 304 0
+"GET /login/ HTTP/1.1" 200 3209
+"GET /registro/ HTTP/1.1" 200 5327
+"GET /login/ HTTP/1.1" 200 3209
+"GET /registro/ HTTP/1.1" 200 5327
+"GET /login/ HTTP/1.1" 200 3209
+"GET /registro/ HTTP/1.1" 200 5327
+"GET /registro/ HTTP/1.1" 200 5327
+"GET /registro/ HTTP/1.1" 200 5327
+"GET /login/ HTTP/1.1" 200 3209
+"GET /login/ HTTP/1.1" 200 3209
+"GET / HTTP/1.1" 200 9832
+"GET /static/css/style.css HTTP/1.1" 304 0
+"GET /registro/ HTTP/1.1" 200 5327
+"GET /static/css/auth.css HTTP/1.1" 304 0
+"GET /login/ HTTP/1.1" 200 3209
+"GET /registro/ HTTP/1.1" 200 5327
+"GET /login/ HTTP/1.1" 200 3209
+"GET /registro/ HTTP/1.1" 200 5327
+"GET /login/ HTTP/1.1" 200 3209
+"GET /registro/ HTTP/1.1" 200 5327
+"GET / HTTP/1.1" 200 9832
+"GET /static/css/style.css HTTP/1.1" 304 0
+"GET /login/ HTTP/1.1" 200 3209
+"POST /login/ HTTP/1.1" 302 0
+"GET / HTTP/1.1" 200 10144
+"GET /static/img/subastas/anonimo.png HTTP/1.1" 304 0
+"GET /mis-subastas/ HTTP/1.1" 200 2496
+"GET /static/css/style.css HTTP/1.1" 304 0
+"GET /contacto/ HTTP/1.1" 200 3561
+"GET /static/js/contacto.js HTTP/1.1" 304 0
+"GET / HTTP/1.1" 200 10144
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 200 10144
+"GET /static/css/style.css HTTP/1.1" 304 0
+"GET /static/img/subastas/anonimo.png HTTP/1.1" 304 0
+Not Found: /favicon.ico
+"GET /favicon.ico HTTP/1.1" 404 8220
+"GET /contacto/ HTTP/1.1" 200 3561
+"GET /static/css/contacto.css HTTP/1.1" 304 0
+"GET /static/css/auth.css HTTP/1.1" 304 0
+"GET /static/js/contacto.js HTTP/1.1" 304 0
+"GET /contacto/ HTTP/1.1" 200 3561
+"GET /mis-subastas/ HTTP/1.1" 200 2496
+"GET / HTTP/1.1" 200 10144
+"GET /mis-subastas/ HTTP/1.1" 200 2496
+"GET /contacto/ HTTP/1.1" 200 3561
+Internal Server Error: /perfil/
+Traceback (most recent call last):
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\contrib\auth\decorators.py", line 59, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\tienda\views\auth.py", line 41, in perfil_view
+    return render(request, 'perfil.html', {
+        'usuario': request.user
+    })
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\template\loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\template\loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: perfil.html
+"GET /perfil/ HTTP/1.1" 500 88895
+"GET /logout/ HTTP/1.1" 302 0
+"GET / HTTP/1.1" 200 9832
+"GET /registro/ HTTP/1.1" 200 5327
+"GET /login/ HTTP/1.1" 200 3209
+"GET /registro/ HTTP/1.1" 200 5327
+"GET / HTTP/1.1" 200 9832
+"GET /registro/ HTTP/1.1" 200 5327
+"GET /registro/ HTTP/1.1" 200 5327
+"GET /login/ HTTP/1.1" 200 3209
+"GET / HTTP/1.1" 200 9832
+"GET /contacto/ HTTP/1.1" 200 3201
+"GET / HTTP/1.1" 200 9832
+"GET /contacto/ HTTP/1.1" 200 3201
+"GET / HTTP/1.1" 200 9832
+"GET /contacto/ HTTP/1.1" 200 3201
+"GET /static/css/style.css HTTP/1.1" 304 0
+"GET /static/css/auth.css HTTP/1.1" 304 0
+C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\tienda\views\views.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\tienda\urls.py changed, reloading.
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 200 9895
+"GET /visualizacion/ HTTP/1.1" 200 4433
+"GET /contacto/ HTTP/1.1" 200 3201
+"GET /static/css/contacto.css HTTP/1.1" 304 0
+"GET /contacto/ HTTP/1.1" 200 3201
+"GET / HTTP/1.1" 200 9895
+"GET /registro/ HTTP/1.1" 200 5327
+"GET /login/ HTTP/1.1" 200 3209
+"GET /contacto/ HTTP/1.1" 200 3201
+"GET /registro/ HTTP/1.1" 200 5327
+"GET /login/ HTTP/1.1" 200 3209
+"GET / HTTP/1.1" 200 9895
+"GET /contacto/ HTTP/1.1" 200 3201
+"GET /static/css/style.css HTTP/1.1" 304 0
+"GET /static/js/contacto.js HTTP/1.1" 304 0
+"GET /visualizacion/ HTTP/1.1" 200 4433
+"GET /visualizacion/ HTTP/1.1" 200 4433
+"GET /registro/ HTTP/1.1" 200 5327
+"GET /login/ HTTP/1.1" 200 3209
+"GET /static/css/auth.css HTTP/1.1" 304 0
+"POST /login/ HTTP/1.1" 302 0
+"GET / HTTP/1.1" 200 10207
+"GET /static/img/subastas/anonimo.png HTTP/1.1" 304 0
+"GET /contacto/ HTTP/1.1" 200 3561
+Internal Server Error: /perfil/
+Traceback (most recent call last):
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\contrib\auth\decorators.py", line 59, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\tienda\views\auth.py", line 41, in perfil_view
+    return render(request, 'perfil.html', {
+        'usuario': request.user
+    })
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\template\loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+  File "C:\Users\Paulo\Downloads\FINAL HECHO\proyecto\.venv\Lib\site-packages\django\template\loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: perfil.html
+"GET /perfil/ HTTP/1.1" 500 88895
+"GET /mis-subastas/ HTTP/1.1" 200 2559
+"GET /logout/ HTTP/1.1" 302 0
+"GET / HTTP/1.1" 200 9895
+"GET /registro/ HTTP/1.1" 200 5327
+"GET /login/ HTTP/1.1" 200 3209
+"GET /registro/ HTTP/1.1" 200 5327
+"GET / HTTP/1.1" 200 9895
+"GET /visualizacion/ HTTP/1.1" 200 4433

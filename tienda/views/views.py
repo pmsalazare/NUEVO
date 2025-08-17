@@ -66,3 +66,7 @@ def lista_motos(request):
         'motos': motos
     })
 
+from django.shortcuts import render
+
+def visualizacion_relaciones(request):
+    return render(request, 'tienda/estructura.html')

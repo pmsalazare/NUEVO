@@ -73,3 +73,10 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 });
+function toggleMenu() {
+  const menu = document.getElementById('user-dropdown');
+  if (menu) {
+    menu.classList.toggle('show');
+    menu.classList.toggle('hidden');
+  }
+}
